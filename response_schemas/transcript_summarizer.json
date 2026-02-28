@@ -1,0 +1,28 @@
+{
+  "agent_name": "Transcript Summarizer Agent",
+  "agent_id": "69a2dc3a3dad68d04a05e72e",
+  "description": "Processes interview transcripts to extract key themes, notable quotes, action items, and participant sentiment; creates structured interview summaries with cross-participant analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "participant_summaries": "string",
+    "key_themes": "string",
+    "notable_quotes": "string",
+    "action_items": "string",
+    "sentiment_by_topic": "string",
+    "cross_analysis": "string",
+    "unexpected_insights": "string",
+    "jobs_to_be_done": "string"
+  },
+  "example_response": {
+    "participant_summaries": "Per-transcript structured summaries with participant context",
+    "key_themes": "5-8 key themes extracted with supporting evidence",
+    "notable_quotes": "Most impactful direct quotes (3-5 per transcript)",
+    "action_items": "Concrete action items and suggestions from participants",
+    "sentiment_by_topic": "Participant sentiment ratings per topic (1-5 scale)",
+    "cross_analysis": "Cross-participant analysis showing consensus vs divergent views",
+    "unexpected_insights": "Unexpected insights or contradictions flagged",
+    "jobs_to_be_done": "Jobs to be Done framework analysis from interview data"
+  }
+}

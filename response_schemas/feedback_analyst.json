@@ -1,0 +1,26 @@
+{
+  "agent_name": "Feedback Analyst Agent",
+  "agent_id": "69a2dc3aca382aad35aa3f49",
+  "description": "Analyzes uploaded feedback data into themed insights; identifies sentiment patterns, pain points, and feature requests with frequency counts and user impact scores",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "themes": "string",
+    "sentiment_analysis": "string",
+    "pain_points": "string",
+    "feature_requests": "string",
+    "key_quotes": "string",
+    "metrics_summary": "string",
+    "trend_indicators": "string"
+  },
+  "example_response": {
+    "themes": "Categorized feedback themes with descriptions and distribution percentages",
+    "sentiment_analysis": "Sentiment breakdown (positive/negative/neutral) with confidence scores",
+    "pain_points": "Top pain points ranked by frequency and severity",
+    "feature_requests": "Extracted feature requests with user impact scores (1-10)",
+    "key_quotes": "Notable user quotes representing each theme",
+    "metrics_summary": "Key metrics including satisfaction score, NPS breakdown, theme distribution",
+    "trend_indicators": "Trend analysis showing if issues are growing or declining"
+  }
+}

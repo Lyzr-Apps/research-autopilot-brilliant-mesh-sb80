@@ -1,0 +1,54 @@
+{
+  "app_name": "ResearchPilot",
+  "description": "AI-Powered User Research Hub for Product Managers",
+  "agent_ids": {
+    "research_orchestrator": "69a2dc647d10af8965e14aa0",
+    "survey_designer": "69a2dc3a82f3c040a0ec3225",
+    "feedback_analyst": "69a2dc3aca382aad35aa3f49",
+    "transcript_summarizer": "69a2dc3a3dad68d04a05e72e",
+    "outreach_agent": "69a2dc837dae55a11f83a16f",
+    "documentation_sync": "69a2dc84d6637621a35735e9"
+  },
+  "manager_agent_id": "69a2dc647d10af8965e14aa0",
+  "sub_agent_ids": [
+    "69a2dc3a82f3c040a0ec3225",
+    "69a2dc3aca382aad35aa3f49",
+    "69a2dc3a3dad68d04a05e72e"
+  ],
+  "independent_agent_ids": [
+    "69a2dc837dae55a11f83a16f",
+    "69a2dc84d6637621a35735e9"
+  ],
+  "tool_integrations": {
+    "outreach_agent": {
+      "gmail": {
+        "tool_name": "gmail",
+        "tool_source": "composio",
+        "actions": ["GMAIL_SEND_EMAIL"],
+        "persist_auth": true
+      },
+      "googlecalendar": {
+        "tool_name": "googlecalendar",
+        "tool_source": "composio",
+        "actions": ["GOOGLECALENDAR_CREATE_EVENT"],
+        "persist_auth": true
+      }
+    },
+    "documentation_sync": {
+      "github": {
+        "tool_name": "github",
+        "tool_source": "composio",
+        "actions": ["GITHUB_CREATE_AN_ISSUE"],
+        "persist_auth": true
+      },
+      "notion": {
+        "tool_name": "notion",
+        "tool_source": "composio",
+        "actions": ["NOTION_CREATE_A_PAGE"],
+        "persist_auth": true
+      }
+    }
+  },
+  "created_at": "2026-02-28",
+  "status": "complete"
+}

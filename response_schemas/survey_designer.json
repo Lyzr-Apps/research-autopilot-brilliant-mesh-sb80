@@ -1,0 +1,26 @@
+{
+  "agent_name": "Survey Designer Agent",
+  "agent_id": "69a2dc3a82f3c040a0ec3225",
+  "description": "Generates targeted survey questions based on the PM's research objective, user segment, and study goals; outputs structured survey with question types and logic",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "survey_title": "string",
+    "target_audience": "string",
+    "questions": "string",
+    "question_rationale": "string",
+    "skip_logic": "string",
+    "estimated_completion_time": "string",
+    "distribution_strategy": "string"
+  },
+  "example_response": {
+    "survey_title": "Title of the survey",
+    "target_audience": "Description of the target audience and segment",
+    "questions": "Numbered list of all survey questions with their type",
+    "question_rationale": "Explanation of what each question measures",
+    "skip_logic": "Skip logic rules and conditional question flows",
+    "estimated_completion_time": "Estimated time to complete the survey",
+    "distribution_strategy": "Recommended channels and methods for distributing the survey"
+  }
+}

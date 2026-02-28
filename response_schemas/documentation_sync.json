@@ -1,0 +1,22 @@
+{
+  "agent_name": "Documentation Sync Agent",
+  "agent_id": "69a2dc84d6637621a35735e9",
+  "description": "Pushes research summaries, key findings, and recommendations to Notion pages; creates/updates GitHub issues for recommended features with labels and priority levels",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "notion_page_summary": "string",
+    "github_issues_created": "string",
+    "tracking_links": "string",
+    "metadata": "string",
+    "sync_status": "string"
+  },
+  "example_response": {
+    "notion_page_summary": "Summary of the Notion page created with key content sections",
+    "github_issues_created": "List of GitHub issues created with titles, priorities, and labels",
+    "tracking_links": "Links to Notion pages and GitHub issues for tracking",
+    "metadata": "Research metadata including date, participants, methodology, confidence level",
+    "sync_status": "Status of documentation sync operations"
+  }
+}

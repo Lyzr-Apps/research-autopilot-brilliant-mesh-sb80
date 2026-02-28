@@ -1,0 +1,139 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "PM Research Objective + Data",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "research_orchestrator",
+        "type": "Agent",
+        "label": "Research Orchestrator (Manager)",
+        "nodeCategory": "agent",
+        "agent_id": "69a2dc647d10af8965e14aa0"
+      },
+      {
+        "id": "survey_designer",
+        "type": "Agent",
+        "label": "Survey Designer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2dc3a82f3c040a0ec3225"
+      },
+      {
+        "id": "feedback_analyst",
+        "type": "Agent",
+        "label": "Feedback Analyst Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2dc3aca382aad35aa3f49"
+      },
+      {
+        "id": "transcript_summarizer",
+        "type": "Agent",
+        "label": "Transcript Summarizer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2dc3a3dad68d04a05e72e"
+      },
+      {
+        "id": "outreach_agent",
+        "type": "Agent",
+        "label": "Outreach Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2dc837dae55a11f83a16f"
+      },
+      {
+        "id": "documentation_sync",
+        "type": "Agent",
+        "label": "Documentation Sync Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2dc84d6637621a35735e9"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Research Results",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "research_orchestrator" },
+      { "source": "research_orchestrator", "target": "survey_designer" },
+      { "source": "research_orchestrator", "target": "feedback_analyst" },
+      { "source": "research_orchestrator", "target": "transcript_summarizer" },
+      { "source": "survey_designer", "target": "research_orchestrator" },
+      { "source": "feedback_analyst", "target": "research_orchestrator" },
+      { "source": "transcript_summarizer", "target": "research_orchestrator" },
+      { "source": "research_orchestrator", "target": "outreach_agent" },
+      { "source": "research_orchestrator", "target": "documentation_sync" },
+      { "source": "outreach_agent", "target": "output_node" },
+      { "source": "documentation_sync", "target": "output_node" }
+    ]
+  },
+  "agents": {
+    "research_orchestrator": {
+      "agent_id": "69a2dc647d10af8965e14aa0",
+      "name": "Research Orchestrator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "69a2dc3a82f3c040a0ec3225",
+        "69a2dc3aca382aad35aa3f49",
+        "69a2dc3a3dad68d04a05e72e"
+      ]
+    },
+    "survey_designer": {
+      "agent_id": "69a2dc3a82f3c040a0ec3225",
+      "name": "Survey Designer Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "parent": "69a2dc647d10af8965e14aa0"
+    },
+    "feedback_analyst": {
+      "agent_id": "69a2dc3aca382aad35aa3f49",
+      "name": "Feedback Analyst Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.9,
+      "parent": "69a2dc647d10af8965e14aa0"
+    },
+    "transcript_summarizer": {
+      "agent_id": "69a2dc3a3dad68d04a05e72e",
+      "name": "Transcript Summarizer Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "parent": "69a2dc647d10af8965e14aa0"
+    },
+    "outreach_agent": {
+      "agent_id": "69a2dc837dae55a11f83a16f",
+      "name": "Outreach Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "tools": ["GMAIL_SEND_EMAIL", "GOOGLECALENDAR_CREATE_EVENT"]
+    },
+    "documentation_sync": {
+      "agent_id": "69a2dc84d6637621a35735e9",
+      "name": "Documentation Sync Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "tools": ["GITHUB_CREATE_AN_ISSUE", "NOTION_CREATE_A_PAGE"]
+    }
+  }
+}

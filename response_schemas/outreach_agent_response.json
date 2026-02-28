@@ -1,0 +1,22 @@
+{
+  "agent_name": "Outreach Agent",
+  "agent_id": "69a2dc837dae55a11f83a16f",
+  "description": "Drafts personalized interview invitation emails based on research objectives and participant profiles; suggests optimal time slots; sends approved emails via Gmail and creates calendar events",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "draft_emails": "string",
+    "suggested_time_slots": "string",
+    "screener_questions": "string",
+    "participant_notes": "string",
+    "action_status": "string"
+  },
+  "example_response": {
+    "draft_emails": "sample string",
+    "suggested_time_slots": "sample string",
+    "screener_questions": "sample string",
+    "participant_notes": "sample string",
+    "action_status": "sample string"
+  }
+}

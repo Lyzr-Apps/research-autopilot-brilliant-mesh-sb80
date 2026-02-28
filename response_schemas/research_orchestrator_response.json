@@ -1,0 +1,26 @@
+{
+  "agent_name": "Research Orchestrator",
+  "agent_id": "69a2dc647d10af8965e14aa0",
+  "description": "Coordinates survey creation, feedback analysis, and transcript summarization sub-agents; aggregates outputs into a unified research report with prioritized feature recommendations and user impact scores",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "survey_questions": "string",
+    "feedback_analysis": "string",
+    "transcript_insights": "string",
+    "prioritized_recommendations": "string",
+    "impact_scores": "string",
+    "next_steps": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "survey_questions": "sample string",
+    "feedback_analysis": "sample string",
+    "transcript_insights": "sample string",
+    "prioritized_recommendations": "sample string",
+    "impact_scores": "sample string",
+    "next_steps": "sample string"
+  }
+}
